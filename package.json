@@ -1,0 +1,24 @@
+{
+  "name": "qcfy-e2e-automation",
+  "version": "1.0.0",
+  "description": "Playwright E2E automation for QuickChess4U, testing the deployed app at https://quickchessforyou.com/",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@seontechnologies/playwright-utils": "^3.14.0",
+    "@types/node": "^24.0.0",
+    "dotenv": "^17.2.3",
+    "typescript": "^5.7.0"
+  }
+}
